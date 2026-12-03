@@ -1,47 +1,24 @@
-# Flutter Webview version 4.0
+# Flutter WebView
 
-Easy to create webview with flutter
+Projeto Flutter para abrir páginas web dentro de uma app Android ou iOS. Estou a usar esta base para desenvolver a minha própria app e adaptar o conteúdo e a navegação ao que o projeto precisar.
 
-## Youtube Link
+## Executar localmente
 
-[![Watch the video](https://img.youtube.com/vi/2eoPLQJwr8c/sddefault.jpg)](https://youtu.be/2eoPLQJwr8c)
-https://youtu.be/2eoPLQJwr8c
+Usa Flutter com Dart 3.10 ou superior, abaixo da versão 4, e um emulador ou dispositivo Android. A configuração Android usa Gradle 9.5 e Java 25. Para executar em iOS, usa macOS com Xcode e um simulador ou dispositivo iOS.
 
+A partir da raiz do projeto, instala as dependências e inicia a app.
 
-
-## Playlist Flutter Intensive Club
-
-https://www.youtube.com/playlist?list=PLQvQbJRJpIZ67MrVzPDOYtAs7wmFjmFUI (https://www.youtube.com/playlist?list=PLQvQbJRJpIZ67MrVzPDOYtAs7wmFjmFUI)
-
-## Roadmap Learing Flutter by Flutter Intensive Club (FIC)
-
-https://miro.com/app/board/uXjVPKAz1i4=/?share_link_id=218530192751 (https://miro.com/app/board/uXjVPKAz1i4=/?share_link_id=218530192751)
-
-
-
-## ScreenShot
-
-| picture 1         | picture 2           |
-|--------------|----------------|
-| <img src="1.png" width="300"/> | <img src="1.png" width="300"/>      |
-
-## Packages
-* https://pub.dev/packages/webview_flutter
-
-pubspec.yml
+```sh
+flutter pub get
+flutter run
 ```
-dependencies:
-  cupertino_icons: ^1.0.2
-  flutter:
-    sdk: flutter
-  webview_flutter: ^4.0.1
-```  
 
+## Personalizar a app
 
-## Contact:
-* Consultation Flutter and Endorse https://t.me/bahri_bhe
-* Youtube: https://youtube.com/@codewithbahri
-* Github: https://github.com/bahrie127
-* Linkedin: https://linkedin.com/in/bahrie
-* Roadmap Flutter: https://youtu.be/e2zMJqDBmoY
-* Medium: https://medium.com/@bahri
+- [lib/main.dart](lib/main.dart) define o título e o tema da aplicação.
+- [lib/webview_page.dart](lib/webview_page.dart) configura a WebView com o pacote `webview_flutter`. Altera o URL em `loadRequest` para escolher a página inicial e o texto em `AppBar` para mudar o título do ecrã.
+- O mesmo ficheiro define as regras de navegação em `onNavigationRequest`. O exemplo atual bloqueia links que começam por `https://www.youtube.com/`.
+
+## Créditos
+
+O ponto de partida foi o exemplo Flutter WebView 4.0 de Bahri (Code with Bahri).
